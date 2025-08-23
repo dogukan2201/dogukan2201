@@ -37,7 +37,7 @@
 <div align="center">
   <h2>🌐 Personal Website</h2>
   <a href="https://dogukanozturk.net" target="_blank">
-    <img src="https://img.shields.io/badge/-dogukanozturk.net-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Website" />
+<img src="https://img.shields.io/badge/-dogukanozturk.net-000000?style=for-the-badge&logo=internet-explorer&logoColor=white" alt="Personal Website" />
   </a>
 </div>
 
