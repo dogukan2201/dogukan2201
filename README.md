@@ -34,7 +34,12 @@
   </p>
 </div>
 
-
+<div align="center">
+  <h2>🌐 Personal Website</h2>
+  <a href="https://dogukanozturk.net" target="_blank">
+    <img src="https://img.shields.io/badge/-dogukanozturk.net-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Website" />
+  </a>
+</div>
 
 <div align="center">
   <h2>🤝 Connect with Me</h2>
