@@ -28,7 +28,7 @@ I build fast, responsive web and mobile apps with a focus on clean UI and solid 
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [**Adfluencer**](https://github.com/dogukan2201/AdfluencerWeb) | Influencer marketing platform matching brands with creators; campaigns and real-time chat | React · TypeScript · SignalR |
-| [**EmbeddingGemma Semantic Search**](https://github.com/dogukan2201/EmbeddingGemma) · [demo](https://embedding-gemma.vercel.app) | Semantic search running fully in the browser with Google's EmbeddingGemma | Transformers.js · ONNX · React |
+| [**EmbeddingGemma Semantic Search**](https://github.com/dogukan2201/EmbeddingGemma) | Semantic search running fully in the browser with Google's EmbeddingGemma | Transformers.js · ONNX · React |
 | [**Bloomtalya Guesthouse**](https://github.com/dogukan2201/HotelLandingPageWeb) | Multilingual (TR/EN), SEO-friendly website for a guesthouse client | Next.js · next-intl · shadcn/ui |
 | [**Blade**](https://github.com/dogukan2201/BladeMobileApp) | Barber booking app with separate customer and barber experiences | Expo · React Native · Clerk |
 | [**Travel Planner**](https://github.com/dogukan2201/TravelPlannerMobileApp) | Explore destinations, keep a personal travel list and trip to-dos, open places in Google Maps | Expo · React Native |
