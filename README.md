@@ -52,12 +52,5 @@
 </div>
 
 <div align="center">
-  <h2>📄 Resume</h2>
-  <a href="https://docs.google.com/document/d/1Y6UMl0bKnQh3bW474D2J8YuRi6ExI-PW/edit?usp=drive_link&ouid=101041546416668089907&rtpof=true&sd=true" target="_blank">
-    <img src="https://img.shields.io/badge/-View%20Resume-2B579A?style=for-the-badge&logo=microsoft-word&logoColor=white" alt="Resume" />
-  </a>
-</div>
-
-<div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2800&pause=2000&color=A9FEF7&center=true&vCenter=true&width=940&lines=Thanks+for+visiting!+Feel+free+to+reach+out+%F0%9F%98%8A" alt="Typing SVG" />
 </div>
