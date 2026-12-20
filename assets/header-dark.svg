@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="308" viewBox="0 0 1200 308" role="img" aria-labelledby="title">
+<title id="title">Doğukan Öztürk — Software Developer</title>
+<defs><clipPath id="round"><rect width="1200" height="308" rx="23"/></clipPath>
+<linearGradient id="bg" x2="100%" y2="25%"><stop offset="0" stop-color="#0b1222"/><stop offset="0.5" stop-color="#101c36"/><stop offset="1" stop-color="#101a33"/></linearGradient>
+<linearGradient id="face" x2="100%" y2="100%"><stop offset="0" stop-color="#3555b9"/><stop offset="0.5" stop-color="#284083"/><stop offset="1" stop-color="#1c3062"/></linearGradient>
+<linearGradient id="rim" x2="100%" y2="20%"><stop offset="0" stop-color="#97f7ff"/><stop offset="0.3333333333333333" stop-color="#5dd8ff"/><stop offset="0.6666666666666666" stop-color="#5a7aff"/><stop offset="1" stop-color="#adb9ff"/></linearGradient>
+<linearGradient id="edge" x2="100%" y2="0%"><stop offset="0" stop-color="#50ccf0"/><stop offset="0.25" stop-color="#317de4"/><stop offset="0.5" stop-color="#5261d6"/><stop offset="0.75" stop-color="#4749b7"/><stop offset="1" stop-color="#8680f5"/></linearGradient>
+<linearGradient id="low" x2="100%" y2="10%"><stop offset="0" stop-color="#5a89ef"/><stop offset="0.3333333333333333" stop-color="#3763cf"/><stop offset="0.6666666666666666" stop-color="#363daa"/><stop offset="1" stop-color="#7772df"/></linearGradient>
+<linearGradient id="bar" x2="100%" y2="0%"><stop offset="0" stop-color="#67e8f9"/><stop offset="1" stop-color="#708bff"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#195895" stop-opacity=".81"/><stop offset="1" stop-color="#195895" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#7fb1ff" opacity=".35"/></pattern>
+<linearGradient id="alpha"><stop stop-color="white" stop-opacity="0"/><stop offset=".54" stop-color="white"/></linearGradient>
+<mask id="fade"><rect x="492" width="708" height="308" fill="url(#alpha)"/></mask>
+</defs><g clip-path="url(#round)">
+<rect width="1200" height="308" fill="url(#bg)"/>
+<ellipse cx="951" cy="158" rx="370" ry="258" fill="url(#halo)"/>
+<rect x="492" width="708" height="308" fill="url(#grid)" mask="url(#fade)"/>
+<g transform="translate(939 157)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-268 -290l598 299M-268 -22l598 -299" fill="none" stroke="#559add" stroke-width="1" opacity="0.16"/>
+<path d="M-268 -238l598 299M-268 30l598 -299" fill="none" stroke="#559add" stroke-width="1" opacity="0.16"/>
+<path d="M-268 -186l598 299M-268 82l598 -299" fill="none" stroke="#559add" stroke-width="1" opacity="0.16"/>
+<path d="M-268 -134l598 299M-268 134l598 -299" fill="none" stroke="#559add" stroke-width="1" opacity="0.16"/>
+<path d="M-268 -82l598 299M-268 186l598 -299" fill="none" stroke="#559add" stroke-width="1" opacity="0.16"/>
+<path d="M-268 -30l598 299M-268 238l598 -299" fill="none" stroke="#559add" stroke-width="1" opacity="0.16"/>
+<path d="M-268 22l598 299M-268 290l598 -299" fill="none" stroke="#559add" stroke-width="1" opacity="0.16"/>
+<path d="M-94 5L-217 -56h-53" fill="none" stroke="#559add" stroke-width="1.7" opacity="0.65"/>
+<circle cx="-217" cy="-56" r="5.5" stroke="#559add" stroke-width="2" fill="#0d1530"/><circle cx="-217" cy="-56" r="2" fill="#67e8f9"/>
+<path d="M-105 27L-182 66h-53" fill="none" stroke="#559add" stroke-width="1.7" opacity="0.65"/>
+<circle cx="-182" cy="66" r="5.5" stroke="#559add" stroke-width="2" fill="#0d1530"/><circle cx="-182" cy="66" r="2" fill="#67e8f9"/>
+<path d="M105 0L184 -40h135" fill="none" stroke="#559add" stroke-width="1.7" opacity="0.65"/>
+<circle cx="184" cy="-40" r="5.5" stroke="#559add" stroke-width="2" fill="#0d1530"/><circle cx="184" cy="-40" r="2" fill="#67e8f9"/>
+<path d="M100 1L215 56h135" fill="none" stroke="#559add" stroke-width="1.7" opacity="0.65"/>
+<circle cx="215" cy="56" r="5.5" stroke="#559add" stroke-width="2" fill="#0d1530"/><circle cx="215" cy="56" r="2" fill="#67e8f9"/>
+<path d="M-50 -77L-124 -114h-53" fill="none" stroke="#559add" stroke-width="1.7" opacity="0.65"/>
+<circle cx="-124" cy="-114" r="5.5" stroke="#559add" stroke-width="2" fill="#0d1530"/><circle cx="-124" cy="-114" r="2" fill="#67e8f9"/>
+<path d="M52 92L91 111h135" fill="none" stroke="#559add" stroke-width="1.7" opacity="0.65"/>
+<circle cx="91" cy="111" r="5.5" stroke="#559add" stroke-width="2" fill="#0d1530"/><circle cx="91" cy="111" r="2" fill="#67e8f9"/>
+<g transform="translate(0 47)">
+<path d="M-139 0V13Q-139 19 -128 24L-23 77Q0 88 23 77L128 24Q139 19 139 13V0L0 42Z" fill="url(#low)" stroke="#7a8cff" stroke-width="1.3" opacity="1"/>
+<path d="M-128 -11L-23 -64Q0 -75 23 -64L128 -11Q150 0 128 11L23 64Q0 75 -23 64L-128 11Q-150 0 -128 -11Z" fill="url(#low)" stroke="#b9e6ff" stroke-width="2.4" opacity="1"/>
+<g transform="translate(0 -8) scale(.92)">
+<path d="M-128 -11L-23 -64Q0 -75 23 -64L128 -11Q150 0 128 11L23 64Q0 75 -23 64L-128 11Q-150 0 -128 -11Z" fill="#080d20" stroke="none" stroke-width="0" opacity="0.51"/>
+</g>
+<path d="M85 39l4 -2" fill="none" stroke="#acbbff" stroke-width="3" opacity="1"/>
+<path d="M96 33.5l4 -2" fill="none" stroke="#acbbff" stroke-width="3" opacity="1"/>
+<path d="M107 28l4 -2" fill="none" stroke="#acbbff" stroke-width="3" opacity="1"/>
+</g>
+<g transform="translate(0 -2)">
+<path d="M-139 0V13Q-139 19 -128 24L-23 77Q0 88 23 77L128 24Q139 19 139 13V0L0 42Z" fill="url(#edge)" stroke="#80beff" stroke-width="1.3" opacity="1"/>
+<path d="M-128 -11L-23 -64Q0 -75 23 -64L128 -11Q150 0 128 11L23 64Q0 75 -23 64L-128 11Q-150 0 -128 -11Z" fill="url(#rim)" stroke="#b9e6ff" stroke-width="2.4" opacity="1"/>
+<g transform="translate(0 -8) scale(.92)">
+<path d="M-128 -11L-23 -64Q0 -75 23 -64L128 -11Q150 0 128 11L23 64Q0 75 -23 64L-128 11Q-150 0 -128 -11Z" fill="#080d20" stroke="none" stroke-width="0" opacity="0.51"/>
+</g>
+<path d="M85 39l4 -2" fill="none" stroke="#acbbff" stroke-width="3" opacity="1"/>
+<path d="M96 33.5l4 -2" fill="none" stroke="#acbbff" stroke-width="3" opacity="1"/>
+<path d="M107 28l4 -2" fill="none" stroke="#acbbff" stroke-width="3" opacity="1"/>
+</g>
+<g transform="translate(0 -51)">
+<path d="M-139 0V13Q-139 19 -128 24L-23 77Q0 88 23 77L128 24Q139 19 139 13V0L0 42Z" fill="url(#edge)" stroke="#80beff" stroke-width="1.3" opacity="1"/>
+<path d="M-128 -11L-23 -64Q0 -75 23 -64L128 -11Q150 0 128 11L23 64Q0 75 -23 64L-128 11Q-150 0 -128 -11Z" fill="url(#face)" stroke="url(#rim)" stroke-width="2.4" opacity="1"/>
+<g transform="scale(.9)">
+<path d="M-128 -11L-23 -64Q0 -75 23 -64L128 -11Q150 0 128 11L23 64Q0 75 -23 64L-128 11Q-150 0 -128 -11Z" fill="none" stroke="#9abaff" stroke-width="1.2" opacity="0.48"/>
+</g>
+<path d="M-35 -16L-66 0L-35 16 M35 -16L66 0L35 16" fill="none" stroke="#f4fcff" stroke-width="9" opacity="1"/>
+<path d="M13 -24L-13 24" fill="none" stroke="#7cf6ff" stroke-width="9" opacity="1"/>
+<path d="M85 39l4 -2" fill="none" stroke="#d2faff" stroke-width="3" opacity="1"/>
+<path d="M96 33.5l4 -2" fill="none" stroke="#d2faff" stroke-width="3" opacity="1"/>
+<path d="M107 28l4 -2" fill="none" stroke="#d2faff" stroke-width="3" opacity="1"/>
+</g>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+<g aria-label="Doğukan Öztürk" font-family="Open Sans" font-weight="300" fill="#f3f7ff"><path transform="translate(62 150) scale(.03955 -.03955)" d="M1317 745Q1317 377 1124.0 188.5Q931 0 557 0H207V1462H602Q952 1462 1134.5 1279.0Q1317 1096 1317 745ZM1206 741Q1206 1055 1046.5 1213.5Q887 1372 578 1372H309V90H551Q1206 90 1206 741ZM2505 545Q2505 279 2376.0 129.5Q2247 -20 2020 -20Q1877 -20 1768.0 49.0Q1659 118 1601.0 247.0Q1543 376 1543 545Q1543 811 1672.0 959.5Q1801 1108 2026 1108Q2250 1108 2377.5 957.5Q2505 807 2505 545ZM1647 545Q1647 321 1745.5 195.5Q1844 70 2024 70Q2204 70 2302.5 195.5Q2401 321 2401 545Q2401 770 2301.5 894.0Q2202 1018 2022 1018Q1842 1018 1744.5 894.5Q1647 771 1647 545ZM3632 1087V1018L3407 1004Q3497 892 3497 758Q3497 601 3392.5 503.5Q3288 406 3112 406Q3038 406 3008 412Q2949 381 2918.0 339.0Q2887 297 2887 250Q2887 198 2926.5 174.0Q2966 150 3059 150H3249Q3426 150 3520.0 78.5Q3614 7 3614 -133Q3614 -305 3474.5 -398.5Q3335 -492 3077 -492Q2872 -492 2759.5 -413.0Q2647 -334 2647 -193Q2647 -81 2716.5 -7.0Q2786 67 2905 94Q2856 115 2826.5 153.5Q2797 192 2797 242Q2797 351 2936 434Q2841 473 2788.0 556.5Q2735 640 2735 748Q2735 911 2838.5 1009.5Q2942 1108 3118 1108Q3225 1108 3284 1087ZM2752 -184Q2752 -408 3085 -408Q3513 -408 3513 -135Q3513 -37 3446.0 7.0Q3379 51 3229 51H3051Q2752 51 2752 -184ZM2835 748Q2835 622 2911.5 552.5Q2988 483 3116 483Q3252 483 3324.5 552.0Q3397 621 3397 752Q3397 891 3322.5 960.5Q3248 1030 3114 1030Q2984 1030 2909.5 955.5Q2835 881 2835 748ZM3115 1241Q2862 1241 2840 1487H2922Q2936 1400 2982.5 1362.5Q3029 1325 3117 1325Q3205 1325 3251.5 1362.5Q3298 1400 3313 1487H3393Q3363 1241 3115 1241ZM3919 1087V383Q3919 219 3988.0 144.5Q4057 70 4202 70Q4396 70 4487.5 168.0Q4579 266 4579 487V1087H4677V0H4593L4575 150H4569Q4463 -20 4192 -20Q3821 -20 3821 377V1087ZM5116 477 5671 1087H5791L5363 623L5828 0H5709L5296 549L5118 387V0H5019V1556H5118V776L5111 477ZM6648 0 6623 172H6615Q6533 67 6446.5 23.5Q6360 -20 6242 -20Q6082 -20 5993.0 62.0Q5904 144 5904 289Q5904 448 6036.5 536.0Q6169 624 6420 629L6627 635V707Q6627 862 6564.0 941.0Q6501 1020 6361 1020Q6210 1020 6048 936L6011 1022Q6190 1106 6365 1106Q6544 1106 6632.5 1013.0Q6721 920 6721 723V0ZM6248 70Q6422 70 6522.5 169.5Q6623 269 6623 446V553L6433 545Q6204 534 6106.5 473.5Q6009 413 6009 285Q6009 183 6071.5 126.5Q6134 70 6248 70ZM7809 0V705Q7809 869 7740.0 943.5Q7671 1018 7526 1018Q7331 1018 7240.5 919.5Q7150 821 7150 600V0H7051V1087H7135L7154 938H7160Q7266 1108 7537 1108Q7907 1108 7907 711V0ZM10001 733Q10001 385 9827.0 182.5Q9653 -20 9347 -20Q9042 -20 8868.0 182.5Q8694 385 8694 735Q8694 1084 8869.5 1284.5Q9045 1485 9349 1485Q9655 1485 9828.0 1283.5Q10001 1082 10001 733ZM8805 733Q8805 419 8945.0 247.5Q9085 76 9347 76Q9611 76 9750.5 246.0Q9890 416 9890 733Q9890 1049 9750.5 1217.5Q9611 1386 9349 1386Q9088 1386 8946.5 1216.0Q8805 1046 8805 733ZM9094 1727Q9094 1773 9109.5 1793.0Q9125 1813 9157 1813Q9221 1813 9221 1727Q9221 1641 9157 1641Q9094 1641 9094 1727ZM9475 1727Q9475 1773 9490.5 1793.0Q9506 1813 9538 1813Q9602 1813 9602 1727Q9602 1641 9538 1641Q9475 1641 9475 1727ZM10966 0H10190V63L10835 999H10237V1087H10964V1024L10315 88H10966ZM11499 68Q11593 68 11663 84V4Q11591 -20 11497 -20Q11353 -20 11284.5 57.0Q11216 134 11216 299V1001H11055V1059L11216 1104L11266 1350H11317V1087H11636V1001H11317V313Q11317 188 11361.0 128.0Q11405 68 11499 68ZM11962 1087V383Q11962 219 12031.0 144.5Q12100 70 12245 70Q12439 70 12530.5 168.0Q12622 266 12622 487V1087H12720V0H12636L12618 150H12612Q12506 -20 12235 -20Q11864 -20 11864 377V1087ZM12044 1389Q12044 1435 12059.5 1455.0Q12075 1475 12107 1475Q12171 1475 12171 1389Q12171 1303 12107 1303Q12044 1303 12044 1389ZM12425 1389Q12425 1435 12440.5 1455.0Q12456 1475 12488 1475Q12552 1475 12552 1389Q12552 1303 12488 1303Q12425 1303 12425 1389ZM13490 1108Q13559 1108 13638 1094L13619 999Q13551 1016 13478 1016Q13339 1016 13250.0 898.0Q13161 780 13161 600V0H13062V1087H13146L13156 891H13163Q13230 1011 13306.0 1059.5Q13382 1108 13490 1108ZM13934 477 14489 1087H14609L14181 623L14646 0H14527L14114 549L13936 387V0H13837V1556H13936V776L13929 477Z"/></g>
+<text x="68" y="215" font-size="40" fill="#adc5e7" letter-spacing="-.65">Software Developer</text>
+</g>
+</g></svg>
